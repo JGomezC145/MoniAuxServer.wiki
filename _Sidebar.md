@@ -1,0 +1,1 @@
+Si encuentra un error, de cualquier tipo, no dude en mencionarlo.
