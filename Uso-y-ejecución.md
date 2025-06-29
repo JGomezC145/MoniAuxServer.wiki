@@ -11,7 +11,8 @@ El binario generado se llama `MoniAuxServer`. Para ejecutarlo:
 sudo ./MoniAuxServer
 ```
 
-> ⚠️ Se necesita ejecutar como **root** para acceder a `/dev/uinput`
+> [!CAUTION]
+> Se necesita ejecutar como **root** para acceder a `/dev/uinput`
 
 ## Opciones de línea de comandos
 
@@ -66,4 +67,5 @@ sudo udevadm control --reload-rules
 
 - `keymap.cfg` – se genera en el mismo directorio que el ejecutable. Si se ejecuta como root, será propiedad de root.
 
-> Usa `sudo chown $USER:$USER keymap.cfg` para editarlo fácilmente luego.
+> [!TIP]
+> Puede usar `sudo chown $USER:$USER keymap.cfg` para editarlo fácilmente luego.
